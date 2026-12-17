@@ -1,0 +1,9 @@
+state,year,office,district,reporting_unit_id,source_geography_name,dem_votes,rep_votes,other_votes,total_votes,source_url
+MO,2000,president,,MO-KANSAS-CITY,Kansas City,88026,30422,3314,121762,https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/CountyGeneral2000.pdf#page=141
+MO,2000,house,05,MO-KANSAS-CITY,Kansas City,93226,23636,3108,119970,https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/CountyGeneral2000.pdf#page=142
+MO,2000,senate,,MO-KANSAS-CITY,Kansas City,90451,29709,1616,121776,https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/CountyGeneral2000.pdf#page=141
+MO,2002,house,05,MO-KANSAS-CITY,Kansas City,67143,18357,1584,87084,https://www.sos.mo.gov/cmsimages/BlueBook/2003-2004/622-655.pdf#page=6
+MO,2016,house,05,MO-KANSAS-CITY,Kansas City,99065,25863,2966,127894,https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November82016-GeneralElection.pdf#page=47
+MO,2016,senate,,MO-KANSAS-CITY,Kansas City,100102,24048,4549,128699,https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November82016-GeneralElection.pdf#page=14
+MO,2024,house,05,MO-KANSAS-CITY,Kansas City,93992,24634,4005,122631,https://www.sos.mo.gov/cmsimages/bluebook/2025-2026/7_Elections.pdf#page=16
+MO,2024,senate,,MO-KANSAS-CITY,Kansas City,95675,24524,3741,123940,https://www.sos.mo.gov/cmsimages/bluebook/2025-2026/7_Elections.pdf#page=12

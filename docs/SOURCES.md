@@ -6,6 +6,7 @@ This starter uses the user-supplied archives, not a fresh live download. The arc
 |---|---|---|---|
 | Fed household-debt ZIP | household-debt-by-county.csv and .txt | KS/MO, all quarters in 2024 and 2025 | Published category bounds, not exact values; credit Federal Reserve Board / FRBNY CCP–Equifax / BLS as applicable |
 | MEDSL Dataverse ZIP | countypres_2000-2024.csv; codebook; sources-president.csv | KS/MO presidential 2024 rows; documentation preserved | Uploaded rows have version 20260225; supplied codebook date differs. Retain both and cite the actual Dataverse release on publication |
+| Heideman v1.0.0 | Candidate long CSV, county summary, gaps, no-ballot file, corrections log and source register | Regular general federal returns for KS/MO, 2000–2024 | CC BY 4.0 compilation. See the [historical election source record](../data/heideman_source.json) for the archive hash, citation and underlying source terms. |
 | Call the Map ZIP | counties.csv; races.csv; README.txt | KS/MO House, Governor, Senate; race metadata | Supplied README snapshot 2026-11-18T21:33:46Z; CC BY 4.0; credit Call the Map and civicAPI wherever identified by race metadata. Provisional/unverified |
 | Census cartographic boundary KML ZIP | cb_2024_us_county_500k.kml | Kansas county features selected by STATEFP=20 | U.S. Census Bureau 2024 Cartographic Boundary Files, 1:500,000; downloaded 2026-11-18; archive/subset hashes in `data/raw/census/geometry_manifest.json`. U.S. government works generally are not copyright-protected in the United States; cite Census. Boundaries are generalized for small-scale thematic mapping, not legal or area/perimeter analysis. |
 | BLS LAUS annual workbooks | `laucnty08.xlsx`–`laucnty25.xlsx` | National county tables; normalized KS/MO panel covers 2008–2025 | Supplied snapshots; workbook/footer dates and hashes are in `data/raw/bls_laus_annual/csv/workbook_metadata.json`. The 2025 KS/MO figures are 11-month averages excluding October, not full-year annual averages. |
@@ -34,7 +35,7 @@ This starter uses the user-supplied archives, not a fresh live download. The arc
 
 1. Certified 2026 verification or replacement snapshots; record each authoritative source URL and retrieval date.
 2. Official geographic reconciliation for separate Kansas City 2024 returns.
-3. 2024 House data if same-office House comparisons become a requirement. The uploaded Dataverse ZIP has presidential returns only.
+3. Reconcile the 2024 historical House returns and the separate provisional snapshot before constructing same-office changes.
 4. Formal publication citation/license review for the actual MEDSL dataset version; do not infer terms from the CSV extension.
 
 ## New-source checklist

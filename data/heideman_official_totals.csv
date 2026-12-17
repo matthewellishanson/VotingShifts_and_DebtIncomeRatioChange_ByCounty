@@ -1,0 +1,17 @@
+state,year,office,district,official_total_votes,subtract_separate_kansas_city,source_url
+MO,2000,president,,2359892,no,https://clerk.house.gov/member_info/electionInfo/2000/2000Stat.htm
+MO,2000,senate,,2361586,no,https://clerk.house.gov/member_info/electionInfo/2000/2000Stat.htm
+MO,2000,house,01,198347,no,https://clerk.house.gov/member_info/electionInfo/2000/2000Stat.htm
+MO,2000,house,02,298062,no,https://clerk.house.gov/member_info/electionInfo/2000/2000Stat.htm
+MO,2000,house,03,254539,no,https://clerk.house.gov/member_info/electionInfo/2000/2000Stat.htm
+MO,2000,house,04,269889,no,https://clerk.house.gov/member_info/electionInfo/2000/2000Stat.htm
+MO,2000,house,05,232137,yes,https://clerk.house.gov/member_info/electionInfo/2000/2000Stat.htm
+MO,2000,house,06,273201,no,https://clerk.house.gov/member_info/electionInfo/2000/2000Stat.htm
+MO,2000,house,07,273937,no,https://clerk.house.gov/member_info/electionInfo/2000/2000Stat.htm
+MO,2000,house,08,234066,no,https://clerk.house.gov/member_info/electionInfo/2000/2000Stat.htm
+MO,2000,house,09,291610,no,https://clerk.house.gov/member_info/electionInfo/2000/2000Stat.htm
+MO,2002,house,05,186167,yes,https://www.sos.mo.gov/cmsimages/BlueBook/2003-2004/622-655.pdf#page=6
+KS,2008,house,01,262027,no,https://sos.ks.gov/elections/08elec/2008_General_Official_Results.pdf
+MO,2016,house,05,324270,yes,https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November82016-GeneralElection.pdf#page=47
+MO,2024,house,05,331929,yes,https://www.sos.mo.gov/cmsimages/bluebook/2025-2026/7_Elections.pdf#page=16
+MO,2024,senate,,2972559,yes,https://www.sos.mo.gov/cmsimages/bluebook/2025-2026/7_Elections.pdf#page=13

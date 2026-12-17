@@ -111,9 +111,10 @@ def import_sources(root):
             for member, filename in docs:
                 (target.parent / filename).write_bytes(z.read(member))
             manifest["subsets"].append({"path": str(target.relative_to(root)), "rows": len(rows), "sha256": digest(target)})
-    # Include metadata/codebooks too: every file in raw has a recorded digest.
+    # The independent historical adapter inventories its own local archive.
     manifest["raw_files"] = [{"path": p.relative_to(root).as_posix(), "sha256": digest(p)}
-                             for p in sorted(raw.rglob("*")) if p.is_file()]
+                             for p in sorted(raw.rglob("*"))
+                             if p.is_file() and p != raw / "HeidemanCountyElections_1990to2024.zip"]
     write_json(root / "data/source_manifest.json", manifest)
     print("Imported source subsets; preserved original archive hashes.")
 
@@ -266,7 +267,7 @@ def prepare(root):
               "limitations": ["2026 counts are provisional and have not been independently verified against certified returns.",
                   f"{unfinished} of {len(comparison_rows)} source county/part rows are not marked finished=yes; a called race is not certification.",
                   "No exact debt change or debt/electoral-change ratio is calculated.",
-                  "2024 House data were not supplied; same-office House shift is not available.",
+                  "The demo uses the 2024 presidential baseline for cross-office comparisons.",
                   "Missouri has no Governor or Senate comparison in this supplied snapshot."]}
     processed = root / "data/processed"
     write_csv(processed / "county_demo.csv", output)

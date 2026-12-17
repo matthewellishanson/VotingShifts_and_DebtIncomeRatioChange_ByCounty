@@ -12,6 +12,8 @@ The measure is aggregate household debt relative to aggregate income in an area,
 
 ## Elections
 
+The [historical election panel](HISTORICAL_ELECTIONS.md) covers Kansas and Missouri regular general elections for president, House and Senate from 2000 through 2024. The existing debt demo uses its separate MEDSL presidential baseline and provisional 2026 snapshot.
+
 Let D/R be Democratic/Republican candidate votes and T all candidate votes, including other candidates/write-ins:
 
 `margin_pp = 100 * (D - R) / T`

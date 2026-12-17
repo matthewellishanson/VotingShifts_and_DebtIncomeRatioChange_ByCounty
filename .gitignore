@@ -225,8 +225,10 @@ __marimo__/
 # County election/debt project additions (append to your Python .gitignore)
 /data/archives/*
 !/data/archives/README.md
+/data/raw/HeidemanCountyElections_1990to2024.zip
 /data/processed/*
 !/data/processed/README.md
+/reports/historical_elections_audit.md
 /reports/quality_report.*
 /frontend/node_modules/
 /frontend/dist/

@@ -57,6 +57,17 @@ Command reference:
 | `scripts/run.py all` | Both steps; recommended routine command |
 | `-m unittest discover -s tests -v` | Verify margin signs, vote aggregation, mode handling and other core rules |
 
+### Kansas–Missouri historical federal elections
+
+Rebuild the 2000–2024 regular general-election coverage audit and county panels directly from the local Heideman ZIP. The archive stays at `data/raw/HeidemanCountyElections_1990to2024.zip`.
+
+```powershell
+.\.venv\Scripts\python.exe .\scripts\prepare_historical_elections.py
+.\.venv\Scripts\python.exe -m unittest discover -s tests -p test_historical_elections.py -v
+```
+
+See the [historical election guide](docs/HISTORICAL_ELECTIONS.md) for paths, county holds, source attribution and rebuild commands for the separate provisional 2026 comparison.
+
 ### QCEW county-quarter panel
 
 See the [QCEW guide](QCEW_README.md) for coverage, fields and interpretation. Rebuild and test the standard-library-only panel from the local files under `data/raw/qcew/` with:
@@ -112,6 +123,7 @@ The build output is `frontend/dist/` and is ignored. `package-lock.json` is vers
 | `data/archives/` | Original national ZIPs, unchanged except a simpler Fed filename | Local backup; ignored |
 | `data/raw/fed/` | Exact source rows for KS/MO, 2024–2025, plus dictionary | Track |
 | `data/raw/medsl/` | 2024 KS/MO presidential rows, including unresolved Kansas City; codebook/source list | Track |
+| `data/raw/HeidemanCountyElections_1990to2024.zip` | Original Heideman archive for the historical election panel | Local backup; ignored |
 | `data/raw/callthemap/` | KS/MO House, governor and Senate rows, race metadata, source dictionary | Track |
 | `data/source_manifest.json` | Archive/subset SHA-256 hashes and extraction scope | Track |
 | `data/processed/` | Rebuildable CSV/JSON with one row per county | Ignore |

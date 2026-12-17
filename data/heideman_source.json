@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/HeidemanCountyElections_1990to2024.zip",
+  "sha256": "e422fbfb1c56bed6787d08e59eed83d13b4ccf567510c69f94d2802a34b8e625",
+  "version": "1.0.0",
+  "release_date": "2026-09-26",
+  "citation": "Heideman, Paul (2026). U.S. county-level election results: President, U.S. House and U.S. Senate, 1990-2024 (v1.0.0) [Data set]. Zenodo.",
+  "doi": "https://doi.org/10.5281/zenodo.22976553",
+  "license": "CC BY 4.0 for the compilation. Underlying source terms remain applicable.",
+  "license_url": "https://github.com/pmheideman/us-county-election-results/blob/main/LICENSE-DATA.md"
+}
